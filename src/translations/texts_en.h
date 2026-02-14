@@ -1,6 +1,7 @@
 #pragma once
 
 // Supported languages: https://openweathermap.org/current#multi
+//Language: english
 const String OPEN_WEATHER_MAP_LANGUAGE = "en";
 
 const String WEEKDAYS[] = {"Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"};

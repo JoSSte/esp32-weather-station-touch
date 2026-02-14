@@ -1,6 +1,7 @@
 #pragma once
 
 // Supported languages: https://openweathermap.org/current#multi
+// Language: italian
 const String OPEN_WEATHER_MAP_LANGUAGE = "it";
 
 const String WEEKDAYS[] = {"Domenica", "Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato"};

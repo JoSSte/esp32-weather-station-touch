@@ -1,6 +1,7 @@
 #pragma once
 
 // Supported languages: https://openweathermap.org/current#multi
+// Language: dutch
 const String OPEN_WEATHER_MAP_LANGUAGE = "nl";
 
 const String WEEKDAYS[] = {"Zondag", "Maandag", "Dinsdag", "Woensdag", "Donderdag", "Vrijdag", "Zaterdag"};
