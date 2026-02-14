@@ -9,6 +9,7 @@ const String WEEKDAYS_ABBR[] = {"ZO", "MA", "DI", "WOE", "DO", "VRIJ", "ZA"};
 const String SUN_MOON_LABEL[] = {"Zon", "Maan"};
 const String MOON_PHASES[] = {"Nieuwe Maan", "Jonge Maansikkel", "Eerste Kwartier", "Wassende Maan",
                               "Volle Maan", "Krimpende Maan", "Laatste Kwartier", "Krimpende Maan"};
+const String WIND_ICON_NAMES[] = {"N", "NO", "O", "ZO", "S", "ZW", "W", "NW"};
 
 //	Nieuwe maan - vaak afgekort: NM.
 //  Wassende, sikkelvormige maan of jonge maansikkel.

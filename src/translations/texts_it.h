@@ -9,3 +9,4 @@ const String WEEKDAYS_ABBR[] = {"DOM", "LUN", "MAR", "MER", "GIO", "VEN", "SAB"}
 const String SUN_MOON_LABEL[] = {"Sole", "Luna"};
 const String MOON_PHASES[] = {"Luna nuova", "Luna crescente", "Primo quarto", "Gibbosa crescente",
                               "Luna piena", "Gibbosa calante", "Terzo quarto", "Luna calante"};
+const String WIND_ICON_NAMES[] = {"N", "NE", "E", "SE", "S", "SW", "W", "NW"};
