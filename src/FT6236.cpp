@@ -204,7 +204,7 @@ bool TS_Point::operator==(TS_Point p1)
     return ((p1.x == x) && (p1.y == y) && (p1.z == z));
 }
 
-/* != comparator netween two points */
+/* != comparator between two points */
 bool TS_Point::operator!=(TS_Point p1)
 {
     return ((p1.x != x) || (p1.y != y) || (p1.z != z));
