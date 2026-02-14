@@ -33,9 +33,9 @@ bool IS_METRIC = true;
 const String OPEN_WEATHER_MAP_API_KEY = "";
 
 /*
-Go to https://openweathermap.org/find?q= and search for a location. Go through the
+Go to https://old.openweathermap.org/find?q= and search for a location. Go through the
 result set and select the entry closest to the actual location you want to display
-data for. It'll be a URL like https://openweathermap.org/city/2657896. The number
+data for. It'll be a URL like https://old.openweathermap.org/city/2657896. The number
 at the end is what you assign to the constant below.
  */
 const String OPEN_WEATHER_MAP_LOCATION_ID = "2657896";
@@ -66,8 +66,6 @@ typedef struct DayForecast {
 } DayForecast;
 
 RectangleDef timeSpritePos = {0, 0, 320, 88};
-
-const String WIND_ICON_NAMES[] = {"N", "NE", "E", "SE", "S", "SW", "W", "NW"};
 
 // average approximation for the actual length of the synodic month
 const double LUNAR_MONTH = 29.530588853;
